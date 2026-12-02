@@ -1,0 +1,15 @@
+2026-11-10 22:12:40.045858-03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "insert into cartao (id, bandeira, data_cadastro, nome)\000d\000avalues ('7bc21246-9578-4860-b6d8-7eab619fd3d2', 'VISA', now(), 'Nubank Plantinum')\000d\000a\000d\000a[*]select * from cartao"; SQL statement:
+insert into cartao (id, bandeira, data_cadastro, nome)
+values ('7bc21246-9578-4860-b6d8-7eab619fd3d2', 'VISA', now(), 'Nubank Plantinum')
+
+select * from cartao [42000-240]
+2026-11-10 22:12:44.598219-03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "insert into cartao (id, bandeira, data_cadastro, nome)\000d\000avalues ('7bc21246-9578-4860-b6d8-7eab619fd3d2', 'VISA', now(), 'Nubank Plantinum')\000d\000a\000d\000a[*]select * from cartao"; SQL statement:
+insert into cartao (id, bandeira, data_cadastro, nome)
+values ('7bc21246-9578-4860-b6d8-7eab619fd3d2', 'VISA', now(), 'Nubank Plantinum')
+
+select * from cartao [42000-240]
+2026-11-22 21:49:57.290299-03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "select * [*]cartoes"; SQL statement:
+select * cartoes [42000-240]
