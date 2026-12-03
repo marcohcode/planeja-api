@@ -13,3 +13,9 @@ select * from cartao [42000-240]
 2026-11-22 21:49:57.290299-03:00 jdbc[13]: exception
 org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "select * [*]cartoes"; SQL statement:
 select * cartoes [42000-240]
+2026-12-03 00:40:29.875712-03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "CARTOES" not found; SQL statement:
+select * from cartoes [42102-240]
+2026-12-03 00:40:30.744847-03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "CARTOES" not found; SQL statement:
+select * from cartoes [42102-240]
